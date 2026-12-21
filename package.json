@@ -18,7 +18,7 @@
     "typescript"
   ],
   "author": "qnvip",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "type": "module",
   "exports": {
     ".": {
