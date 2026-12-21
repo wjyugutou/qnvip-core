@@ -1,5 +1,7 @@
 # @qnvip/core
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 [English](./README.md) | 简体中文
 
 一个现代化的 JavaScript/TypeScript 工具库，提供常用的工具函数和实用方法。
